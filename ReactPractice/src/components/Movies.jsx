@@ -3,7 +3,7 @@ import SeriesCard from './SeriesCard';
 
 const Movie = () => {
   return (
-    <ul>
+    <ul className= "grid grid-three--cols">
       {seriesData.map((curElem) => <SeriesCard key={curElem.id} curElem={curElem} />
       )}
     </ul>
