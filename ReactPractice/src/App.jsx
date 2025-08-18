@@ -1,4 +1,6 @@
 import Movie from "./components/Movies"
+import './index.css';
+import './components/Movies.css';
 
 const App = () => {
   return (

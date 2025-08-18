@@ -1,7 +1,7 @@
 
-/* ? This file contains global CSS styles that apply to the entire application. It 
-allows you to define styles that should be applied globally, affecting all components within the app */ 
- base rule */ 
+/* ? This file contains global CSS styles that apply to the entire application. It allows you to define styles that should be applied globally, affecting all components within the app */
+
+/* base rule */
 * { 
 margin: 0; 
 padding: 0; 
@@ -42,7 +42,6 @@ list-style: none;
 } 
 
 a { 
-
 text-decoration: none; 
 } 
 
@@ -50,8 +49,7 @@ text-decoration: none;
 :root { 
 
 --main-color: #0062ff; 
---supporting-color: 
-#ebf3fe; 
+--supporting-color:#ebf3fe; 
 --heading-color: #000a19; 
 --h-color: #0a043c; 
 
@@ -66,24 +64,25 @@ text-decoration: none;
 
 --white-color: #ffffff; 
 --para-color: #504e4d; 
---bnt-hover-bg-color: 
-#003b99; 
+--bnt-hover-bg-color:#003b99; 
 --btn-box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; 
 }
+
 /*layout */ 
 
 .container { 
 margin: 0 auto; 
 max-width: 142rem; 
 padding: 9.6rem 2.4rem; 
-} 
+}
+
 .grid { 
-    display: grid; 
-    gap: 9.6rem; 
+display: grid; 
+gap: 9.6rem; 
 }
 
 .grid-two-cols { 
-grid-template-columns: repeat (2, 1fr); 
+grid-template-columns: repeat(2, 1fr); 
 }
 
 .grid-three--cols { 
